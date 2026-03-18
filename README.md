@@ -40,6 +40,12 @@
 
 在支持 skills 的 agent 环境里，直接让 agent 陪你打南昌麻将即可。
 
+如果你是通过 `skills` 工具安装，可以直接执行：
+
+```bash
+npx skills add jimyag/play-majiang-with-ai --skill play-nanchang-mahjong
+```
+
 典型触发方式：
 
 - `开一局南昌麻将`
